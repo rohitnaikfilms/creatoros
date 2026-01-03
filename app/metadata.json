@@ -1,0 +1,9 @@
+
+{
+  "name": "CREATOR OS — Travel & UGC Success App",
+  "description": "A high-performance command center for travel and UGC creators. Removes friction from the creative process with AI-driven strategy, location intelligence, and automated post-production guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
